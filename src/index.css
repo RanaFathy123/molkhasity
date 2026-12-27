@@ -1,0 +1,26 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  background: #f8f7f2;
+}
+
+html {
+  direction: rtl;
+}
+
+button {
+  cursor: pointer;
+}
+
+button, input {
+  font-family: inherit;
+}
